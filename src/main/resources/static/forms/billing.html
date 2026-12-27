@@ -1,0 +1,75 @@
+<!--
+You can use this form through Camunda Tasklist
+by setting the formKey of a BPMN Start Event to:
+embedded:/forms/billing.html
+-->
+<form class="form-horizontal">
+    <h3>Billing Information</h3>
+    <div class="form-group">
+        <label for="orderId">Order ID:</label>
+        <input type="number" class="form-control" id="orderId"
+               cam-variable-name="orderId"
+               cam-variable-type="Long" readonly>
+    </div>
+    <div class="form-group">
+        <label for="customerId">Customer ID:</label>
+        <input type="text" class="form-control" id="customerId"
+               cam-variable-name="customerId"
+               cam-variable-type="String" readonly>
+    </div>
+    <div class="form-group">
+        <label for="customerName">Customer Name:</label>
+        <input type="text" class="form-control" id="customerName"
+               cam-variable-name="customerName"
+               cam-variable-type="String" readonly>
+    </div>
+    <div class="form-group">
+        <label for="productId">Product ID:</label>
+        <input type="text" class="form-control" id="productId"
+               cam-variable-name="productId"
+               cam-variable-type="String" readonly>
+    </div>
+    <div class="form-group">
+        <label for="productName">Product Name:</label>
+        <input type="text" class="form-control" id="productName"
+               cam-variable-name="productName"
+               cam-variable-type="String" readonly>
+    </div>
+    <div class="form-group">
+        <label for="price">Price:</label>
+        <input type="text" class="form-control" id="price"
+               cam-variable-name="price"
+               cam-variable-type="Double" readonly>
+    </div>
+    <div class="form-group">
+        <label for="quantity">Quantity:</label>
+        <input type="text" class="form-control" id="quantity"
+               cam-variable-name="quantity"
+               cam-variable-type="Integer" readonly>
+    </div>
+    <div class="form-group">
+        <label for="orderAmount">Order Amount:</label>
+        <input type="text" class="form-control" id="orderAmount"
+               cam-variable-name="orderAmount"
+               cam-variable-type="Double" readonly>
+    </div>
+    <div class="form-group">
+        <label for="discount">Discount Percentage:</label>
+        <input type="text" class="form-control" id="discount"
+               cam-variable-name="discount"
+               cam-variable-type="Double" readonly>
+    </div>
+    <div class="form-group">
+        <label for="netAmount">Net Amount:</label>
+        <input type="text" class="form-control" id="netAmount"
+               cam-variable-name="netAmount"
+               cam-variable-type="Double" readonly>
+    </div>
+    <div class="form-group">
+        <label for="orderConfirmation">Payment Confirmation:</label>
+        <input type="checkbox" class="form-control" id="orderConfirmation"
+               cam-variable-name="orderConfirmation"
+               cam-variable-type="Boolean" />
+        <span>Order Confirmed</span>
+    </div>
+</form>
